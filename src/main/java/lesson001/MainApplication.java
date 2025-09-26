@@ -11,7 +11,6 @@ public class MainApplication {
         box.putItem("Книга");
         box.putItem("роза");
         box.takeItem();
-
         box.closeBox();
     }
 }

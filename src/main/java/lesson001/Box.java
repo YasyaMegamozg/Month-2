@@ -7,20 +7,7 @@ public class Box {
     private String color;
     private String item;
     private boolean isOpen;
-
-    //getters
-    public int getDepth() {
-        return depth;
-    }
-
-    public int getHeight() {
-        return height;
-    }
-
-    public int getWidth() {
-        return width;
-    }
-
+    
     //конструктор
     public Box(int height, int width, int depth, String color) {
         this.depth = depth;
