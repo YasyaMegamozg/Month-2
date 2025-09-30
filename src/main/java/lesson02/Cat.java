@@ -7,9 +7,8 @@ public class Cat extends Animal {
     }
 
     @Override
-    public double swim(int distance) {
+    public void swim(int distance) {
         System.out.println(name + " не умеет плавать!");
         isTired = true;
-        return -1;
     }
 }
