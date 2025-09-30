@@ -1,8 +1,8 @@
 package lesson02;
 
 public class Dog extends Animal {
-    public Dog(String name, int speedOfRunning, int speedOfSwimming, int endurance) {
-        super(name, speedOfRunning, speedOfSwimming, endurance);
+    public Dog(String name, int speedOfRunning, int speedOfSwimming, int endurance, String breed) {
+        super(name, speedOfRunning, speedOfSwimming, endurance, breed);
     }
 
     @Override

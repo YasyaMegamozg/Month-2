@@ -7,12 +7,14 @@ public abstract class Animal {
     int speedOfSwimming;
     int endurance;
     boolean isTired = false;
+    String breed;
 
-    public Animal(String name, int speedOfRunning, int speedOfSwimming, int endurance) {
+    public Animal(String name, int speedOfRunning, int speedOfSwimming, int endurance, String breed) {
         this.name = name;
         this.speedOfRunning = speedOfRunning;
         this.speedOfSwimming = speedOfSwimming;
         this.endurance = endurance;
+        this.breed = breed;
     }
 
     public void run(int distance) {
@@ -32,6 +34,7 @@ public abstract class Animal {
 
         public void info () {
             System.out.println("Имя: " + name);
+            System.out.println("Животное: " + breed);
             System.out.println("Выносливость: " + endurance);
             System.out.println("Состояние: " + (isTired ? "устал" : "полон сил"));
         }
